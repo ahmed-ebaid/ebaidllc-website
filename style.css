@@ -333,6 +333,28 @@ body {
     margin-bottom: 12px;
 }
 
+.app-info p strong {
+    color: var(--text);
+}
+
+.app-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.app-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    background: var(--bg-alt);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-weight: 500;
+}
+
 .app-badges {
     display: flex;
     flex-wrap: wrap;
