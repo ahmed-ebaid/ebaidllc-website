@@ -341,18 +341,20 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-bottom: 14px;
+    margin: 4px 0 16px;
 }
 
 .app-tag {
     display: inline-block;
-    padding: 4px 10px;
+    padding: 4px 12px;
     background: var(--bg-alt);
     border: 1px solid var(--border);
-    color: var(--text);
-    border-radius: 6px;
-    font-size: 0.78rem;
+    color: var(--text-light);
+    border-radius: 20px;
+    font-family: inherit;
+    font-size: 0.8rem;
     font-weight: 500;
+    line-height: 1.5;
 }
 
 .app-badges {
@@ -369,6 +371,7 @@ body {
     border-radius: 20px;
     font-size: 0.8rem;
     font-weight: 600;
+    line-height: 1.5;
     text-decoration: none;
     transition: background 0.2s;
 }
